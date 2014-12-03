@@ -10,3 +10,7 @@ When the server is up it will be serving files from the `/build` directory. Any 
 The production task does not fire up the express server, and won't provide you with browser-sync's live reloading. Simply use `gulp dev` during development
 
     gulp prod
+
+---
+
+See more in [Organization](http://github.com/groupbuddies/theshelf-angular/wiki/Organization)
