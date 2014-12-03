@@ -1,6 +1,6 @@
 ## Launch development server
 
-The browser will automatically be opened and directed to the browser-sync proxy address. 
+The browser will automatically be opened and directed to the browser-sync proxy address.  
 When the server is up it will be serving files from the `/build` directory. Any changes in the `/app` directory will be automatically processed by Gulp and the changes will be injected to any open browsers pointed at the proxy address.
 
     gulp dev
