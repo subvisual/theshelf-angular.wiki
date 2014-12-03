@@ -10,7 +10,6 @@ This project uses the following libraries:
 
 Along with many Gulp libraries (these can be seen in either `package.json`, or at the top of each task in `/gulp/tasks/`).
 
----
 
 ## AngularJS
 
@@ -45,8 +44,6 @@ main.js         (the main file read by Browserify, also where the application is
   example_controller.js
   exaple_directive.js
 ```
-
----
 
 ## Gulp
 
