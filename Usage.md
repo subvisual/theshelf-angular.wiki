@@ -13,4 +13,4 @@ The production task does not fire up the express server, and won't provide you w
 
 ---
 
-See more in [Organization](http://github.com/groupbuddies/theshelf-angular/wiki/Organization)
+More details in [Organization](http://github.com/groupbuddies/theshelf-angular/wiki/Organization)
