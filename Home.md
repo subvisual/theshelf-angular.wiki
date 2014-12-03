@@ -1,6 +1,6 @@
 An AngularJS web client for The Shelf
 
-h2. Basics
+## Basics
 
 * [Installation](http://github.com/groupbuddies/theshelf-angular) (in the README)
 * [Usage](http://github.com/groupbuddies/theshelf-angular/wikis/usage)
