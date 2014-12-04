@@ -5,6 +5,10 @@ When the server is up it will be serving files from the `/build` directory. Any 
 
     gulp dev
 
+Source maps are disabled by default, to enable them add the `debug` flag
+
+    gulp dev --debug
+
 ## Prepare assets for production
 
 The production task does not fire up the express server, and won't provide you with browser-sync's live reloading. Simply use `gulp dev` during development
