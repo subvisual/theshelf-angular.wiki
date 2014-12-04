@@ -90,4 +90,4 @@ Just as there is the `gulp dev` task for development, there is also a `gulp prod
 
 ### Testing
 
-A Gulp tasks also exists for running the test framework (discussed in detail below). Running `gulp test` will run all tests inside the `/test` directory and show the results (and any errors) in the terminal.
+A Gulp tasks also exists for running the test framework (discussed in detail in [Testing](http://github.com/groupbuddies/theshelf-angular/wiki/Testing)). Running `gulp test` will run all tests inside the `/test` directory and show the results (and any errors) in the terminal.
