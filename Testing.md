@@ -12,7 +12,7 @@ e2e tests are carried out using the Angular library [Protractor](https://github.
 
 All e2e tests are run with
 
-    gulp protractor
+    gulp integration
 
 It automatically updates the webdriver and starts the Selenium server.
 
