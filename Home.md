@@ -7,6 +7,10 @@ An AngularJS web client for The Shelf
 * [Organization](http://github.com/groupbuddies/theshelf-angular/wikis/organization)
 * [Testing](http://github.com/groupbuddies/theshelf-angular/wikis/testing)
 
+## Roadmap
+
+[ ] Migrate current [Rails](https://github.com/groupbuddies/theshelf) implementation
+
 ## Help                                                                                                                                                                    
                                                                                                        
 * [Patches and bugs](http://github.com/groupbuddies/theshelf-angular/issues) at Github Issues.
