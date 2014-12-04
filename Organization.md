@@ -47,7 +47,7 @@ main.js         (the main file read by Browserify, also where the application is
 
 ## Gulp
 
-Gulp is a "streaming build system", providing a very fast and efficient method for running build tasks.
+We're using Gulp for running build tasks.
 
 ### Web Server
 
