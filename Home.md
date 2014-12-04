@@ -9,7 +9,7 @@ An AngularJS web client for The Shelf
 
 ## Roadmap
 
-[ ] Migrate current [Rails](https://github.com/groupbuddies/theshelf) implementation
+[ ] Migrate [current Rails implementation](https://github.com/groupbuddies/theshelf)
 
 ## Help                                                                                                                                                                    
                                                                                                        
