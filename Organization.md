@@ -76,7 +76,7 @@ Any images placed within `/app/images` will be automatically copied to the `buil
 
 When any changes are made to the `index.html` file, the new file is simply copied to the `/build/` directory.
 
-Files inside `/app/views/` go through a slightly more complex process. The `gulp-angular-templatecache` module is used in order to process all views/partials, creating the `template.js` file briefly mentioned earlier. This file will contain all the views, now in Javascript format inside Angular's `$templateCache` service. This will allow to include them in the Javascript minification process, as well as avoid extra HTTP requests for views.
+HTML files inside `/app/js/` go through a slightly more complex process. The `gulp-angular-templatecache` module is used in order to process all views/partials, creating the `template.js` file briefly mentioned earlier. This file will contain all the views, now in Javascript format inside Angular's `$templateCache` service. This will allow to include them in the Javascript minification process, as well as avoid extra HTTP requests for views.
 
 ### Watching files
 
