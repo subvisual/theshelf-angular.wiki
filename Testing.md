@@ -21,3 +21,7 @@ It automatically updates the webdriver and starts the Selenium server.
 All unit tests are run with
 
     gulp unit
+
+The default ```unit``` task runs *auto-watch* mode disabled by default. To watch files run it with the following flag:
+
+    gulp unit --watch
