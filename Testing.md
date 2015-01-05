@@ -12,11 +12,21 @@ e2e tests are carried out using the Angular library [Protractor](https://github.
 
 All e2e tests are run with
 
-    gulp integration
+    gulp e2e
 
 It automatically updates the webdriver and starts the Selenium server.
 
-##### Unit Tests
+For running single files, run the following commands
+
+    gulp prepare_e2e
+    gulp server
+    protractor test/protractor.conf.js --specs test/e2e/test_helper.js, <spec_file>
+
+#### Helper functions
+
+There are some helper functions that help test development. Check them in e2e's *test_helper.js* file.
+
+### Unit Tests
 
 All unit tests are run with
 
